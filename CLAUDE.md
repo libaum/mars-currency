@@ -16,7 +16,14 @@ flutter test
 flutter analyze
 ./install_debug.sh     # "Mars Currency Debug", com.catchingclouds.marsfx.debug
 ./install_release.sh   # "Mars Currency",       com.catchingclouds.marsfx
+# Store screenshots as goldens, offline → ../graphix/apps/fx/screenshots/
+flutter test --update-goldens store_screenshots/
 ```
+
+Store screenshots (`store_screenshots/`, not part of `flutter test`): the real
+converter with a fixed set of cached rates and no network, on the phone from
+`../graphix/tools/store_phone.dart`. Then re-render the deck with
+`/usr/bin/python3 ../graphix/tools/make_slides_v2.py ../graphix/apps/fx/store.yaml`.
 
 ## Things that aren't obvious from the code
 
