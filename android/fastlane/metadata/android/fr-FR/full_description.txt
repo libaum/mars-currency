@@ -1,0 +1,11 @@
+Un convertisseur de devises où chaque ligne sert à la fois à saisir un montant et à afficher le résultat. Touchez une devise, saisissez un montant et toutes les autres se mettent à jour aussitôt. Pas de devise de référence, pas d’étapes superflues.
+
+- 60 devises au choix : touchez-en une pour convertir le montant dans n’importe quelle autre
+- Taux de change actualisés à chaque ouverture de l’application et conservés en cache pour fonctionner aussi hors connexion
+- Balayez vers la gauche pour supprimer une devise, vers la droite pour copier le montant, ou faites un appui long pour la déplacer en haut de la liste
+- Interface en noir et blanc, avec thème sombre ou clair au choix dans les Paramètres
+- Pas de publicité, pas de suivi, pas besoin de compte
+
+J’ai créé cette application parce que les convertisseurs de devises que je trouvais étaient soit laids, soit surchargés, soit les deux. Je voulais simplement une liste claire où chaque montant se convertit dans n’importe quelle devise, rien de plus.
+
+Mars — Minimalist And Really Simple. Une collection qui s’agrandit de petits outils sobres, fondés sur une même idée : résoudre un problème sans jamais chercher à capter votre attention. Pas de publicité, pas de suivi, rien qui cherche à vous retenir. Créés par une seule personne, par conviction — des outils qui travaillent pour vous, pas contre vous.

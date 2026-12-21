@@ -1,0 +1,11 @@
+Valuuttamuunnin, jossa voit syöttää summan mille tahansa riville ja nähdä muunnoksen heti muilla riveillä. Napauta valuuttaa ja kirjoita summa, niin muiden valuuttojen summat päivittyvät. Perusvaluuttaa tai ylimääräisiä vaiheita ei tarvita.
+
+- Valittavana 60 valuuttaa – napauta valuuttaa ja muunna summa muihin valuuttoihin
+- Ajantasaiset valuuttakurssit aina, kun avaat sovelluksen. Kurssit tallentuvat välimuistiin, joten sovellus toimii myös ilman verkkoyhteyttä
+- Pyyhkäise vasemmalle poistaaksesi valuutan tai oikealle kopioidaksesi summan. Paina pitkään siirtääksesi valuutan ylimmäksi
+- Mustavalkoinen ulkoasu, tumma tai vaalea tila valittavissa Asetuksista
+- Ei mainoksia, seurantaa eikä käyttäjätiliä
+
+Rakensin tämän, koska löytämäni valuuttamuuntimet olivat joko rumia, täynnä turhaa tai molempia. Halusin vain selkeän listan, jossa summan voi muuntaa suoraan valuutasta toiseen. Ei sen enempää.
+
+Mars — Minimalist And Really Simple. Kasvava joukko pieniä, rauhallisia työkaluja, joita yhdistää yksi ajatus: ratkaistaan yksi ongelma hyvin eikä viedä huomiotasi. Ei mainoksia, seurantaa eikä mitään, mikä yrittää koukuttaa. Teen nämä itse, koska uskon työkaluihin, jotka toimivat sinun hyväksesi eivätkä sinua vastaan.

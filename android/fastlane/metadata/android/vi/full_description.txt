@@ -1,0 +1,11 @@
+Ứng dụng chuyển đổi tiền tệ, trong đó mỗi dòng vừa để nhập số tiền, vừa hiển thị kết quả. Nhấn vào một loại tiền tệ, nhập số tiền; các dòng còn lại cập nhật ngay. Không cần chọn đơn vị tiền tệ gốc hay làm thêm bước nào.
+
+- Chọn trong 60 loại tiền tệ; nhấn vào bất kỳ loại nào để chuyển đổi
+- Tỷ giá mới mỗi lần mở ứng dụng, được lưu lại để vẫn dùng được khi ngoại tuyến
+- Vuốt sang trái để xóa một loại tiền tệ, sang phải để sao chép số tiền; nhấn giữ để đưa lên đầu danh sách
+- Giao diện đen trắng hoàn toàn; chọn chế độ tối hoặc sáng trong Cài đặt
+- Không quảng cáo, không theo dõi, không cần tài khoản
+
+Tôi làm ứng dụng này vì những ứng dụng chuyển đổi tiền tệ tôi tìm được đều xấu, rối mắt hoặc cả hai. Tôi chỉ muốn một danh sách gọn gàng, nơi có thể đổi từ loại tiền này sang loại khác, vậy thôi.
+
+Mars — Minimalist And Really Simple. Một bộ công cụ nhỏ, giản dị đang dần phát triển quanh một ý tưởng: giải quyết tốt một vấn đề và không tìm cách giành sự chú ý của bạn. Không quảng cáo, không theo dõi, không có gì được thiết kế để khiến bạn cứ phải quay lại. Do một người tự làm, vì tin rằng công cụ nên phục vụ bạn, chứ không lợi dụng bạn.

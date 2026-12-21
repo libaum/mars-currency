@@ -1,0 +1,1 @@
+Wybierz walutę, wpisz kwotę. Pozostałe przeliczą się od razu.

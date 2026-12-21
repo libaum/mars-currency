@@ -1,0 +1,11 @@
+Un conversor de divisas en el que cada fila sirve para introducir una cantidad y consultar su equivalencia. Toca una divisa, escribe una cantidad y las demás se actualizan al instante. Sin moneda base ni pasos de más.
+
+- 60 divisas para elegir; toca una para convertirla a cualquiera de las demás
+- Tipos de cambio actualizados cada vez que abres la app y guardados para que puedas seguir usándola sin conexión
+- Desliza a la izquierda para quitar una divisa, a la derecha para copiar la cantidad o mantén pulsado para moverla arriba
+- Diseño en blanco y negro; elige tema claro u oscuro en Ajustes
+- Sin anuncios, sin seguimiento y sin necesidad de crear una cuenta
+
+Hice esta app porque todos los conversores de divisas que encontraba eran feos, estaban recargados o ambas cosas. Quería una lista clara en la que cualquier cantidad se pudiera convertir a las demás, nada más.
+
+Mars — Minimalist And Really Simple. Una familia cada vez mayor de herramientas pequeñas y sencillas, creadas en torno a una idea: resolver bien un problema sin competir por tu atención. Sin anuncios, sin seguimiento ni nada que busque engancharte. Hecha por una sola persona, por convicción: herramientas que trabajan para ti, no en tu contra.

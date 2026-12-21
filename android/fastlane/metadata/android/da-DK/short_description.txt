@@ -1,0 +1,1 @@
+Tryk på en valuta, indtast et beløb. De andre opdateres med det samme.

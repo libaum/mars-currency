@@ -1,0 +1,1 @@
+Bir para birimine dokunun, tutarı girin. Diğerleri anında güncellenir.

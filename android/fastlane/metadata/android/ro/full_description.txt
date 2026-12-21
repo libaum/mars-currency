@@ -1,0 +1,11 @@
+Un convertor valutar în care fiecare rând poate fi folosit atât pentru a introduce o sumă, cât și pentru a vedea echivalentul. Atingeți o monedă, introduceți o sumă, iar toate celelalte se actualizează imediat. Fără monedă de bază și fără pași în plus.
+
+- 60 de valute din care puteți alege; atingeți oricare dintre ele pentru a converti sume
+- Cursuri actualizate de fiecare dată când deschideți aplicația și salvate local, ca să funcționeze și offline
+- Glisați spre stânga pentru a elimina o monedă, spre dreapta pentru a copia suma sau atingeți lung o monedă pentru a o muta în partea de sus
+- Interfață în alb și negru; alegeți tema luminoasă sau întunecată din Setări
+- Fără reclame, fără urmărire și fără cont
+
+Am făcut aplicația fiindcă toate convertoarele valutare pe care le-am găsit erau fie urâte, fie prea încărcate, fie ambele. Voiam o listă simplă și clară, în care fiecare sumă să poată fi convertită în orice altă valută. Atât.
+
+Mars — Minimalist And Really Simple. O colecție tot mai mare de aplicații simple și discrete, făcute după aceeași idee: să rezolve bine o problemă, fără să vă acapareze atenția. Fără reclame, fără urmărire și fără nimic făcut să vă țină mereu în aplicație. Făcute de o singură persoană, din convingere — aplicații care vă ajută, nu vă stau în cale.

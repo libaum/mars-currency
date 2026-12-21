@@ -1,0 +1,1 @@
+Koppints egy pénznemre, írj be egy összeget. A többi azonnal frissül.

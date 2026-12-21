@@ -1,0 +1,11 @@
+Di konverter mata uang ini, setiap baris bisa dipakai untuk memasukkan angka sekaligus melihat hasil konversi. Ketuk mata uang, masukkan angka, dan nilai dalam mata uang lain langsung diperbarui. Tanpa mata uang dasar atau langkah tambahan.
+
+- Pilih dari 60 mata uang, lalu ketuk mata uang mana pun untuk melihat konversinya
+- Kurs terbaru dimuat setiap kali aplikasi dibuka dan disimpan agar tetap bisa digunakan tanpa internet
+- Geser ke kiri untuk menghapus mata uang, ke kanan untuk menyalin jumlah, atau tekan lama untuk memindahkan mata uang ke urutan teratas
+- Tampilan hitam-putih, dengan pilihan tema gelap atau terang di Setelan
+- Tanpa iklan, pelacakan, atau akun
+
+Saya membuat aplikasi ini karena konverter mata uang yang saya temukan tampilannya buruk, terlalu ramai, atau keduanya. Saya hanya ingin daftar rapi tempat setiap angka bisa dibandingkan dengan angka lainnya. Tidak lebih.
+
+Mars — Minimalist And Really Simple. Sekumpulan alat kecil yang terus bertambah, semuanya berangkat dari satu gagasan: menyelesaikan satu masalah dengan baik tanpa berebut perhatian. Tanpa iklan, pelacakan, atau apa pun yang dirancang agar kamu terus terpaku pada layar. Dibuat sendiri, karena saya percaya alat seharusnya bekerja untukmu, bukan mengendalikanmu.

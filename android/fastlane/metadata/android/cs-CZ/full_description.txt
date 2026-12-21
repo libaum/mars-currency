@@ -1,0 +1,11 @@
+Převodník měn, ve kterém můžeš zadat částku u kterékoli měny a hned vidíš přepočet u všech ostatních. Stačí klepnout na měnu a zadat částku. Bez základní měny a zbytečných kroků.
+
+- Na výběr je 60 měn. Klepnutím můžeš převádět mezi kterýmikoli z nich
+- Aktuální kurzy se načtou při každém otevření aplikace a uloží se pro použití offline
+- Přejetím doleva měnu odebereš, doprava zkopíruješ částku. Podržením řádku přesuneš měnu na začátek seznamu
+- Čistě černobílý vzhled, tmavý nebo světlý režim zvolíš v Nastavení
+- Bez reklam, sledování ani nutnosti zakládat účet
+
+Vytvořil jsem tuhle aplikaci, protože každý převodník měn, na který jsem narazil, byl buď ošklivý, přeplácaný, nebo obojí. Chtěl jsem jen přehledný seznam, ve kterém hned vidíš každou částku ve všech ostatních měnách. Nic víc.
+
+Mars — Minimalist And Really Simple. Rodina malých, klidných nástrojů, která se postupně rozrůstá podle jedné myšlenky: dobře vyřešit jeden problém a nevnucovat se. Bez reklam, sledování a ničeho, co by vás mělo udržet v aplikaci. Vytváří je jeden člověk, protože věří v nástroje, které slouží vám, ne naopak.

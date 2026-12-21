@@ -1,0 +1,1 @@
+Touchez une devise, saisissez un montant : les autres se mettent à jour.

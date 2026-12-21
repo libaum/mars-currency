@@ -1,0 +1,11 @@
+En valutaomregner, hvor hver række både kan bruges til at indtaste et beløb og vise et resultat. Tryk på en valuta, indtast et beløb, så opdateres alle de andre med det samme. Ingen basisvaluta eller ekstra trin.
+
+- Vælg mellem 60 valutaer, og tryk på en af dem for at omregne
+- Opdaterede valutakurser hentes, hver gang du åbner appen, og gemmes, så appen også virker offline
+- Stryg til venstre for at fjerne en valuta, til højre for at kopiere beløbet, eller hold fingeren på den for at flytte den til toppen
+- Sort-hvidt design. Vælg mørkt eller lyst tema i Indstillinger
+- Ingen reklamer eller sporing, og du behøver ikke en konto
+
+Jeg lavede appen, fordi de valutaomregnere, jeg fandt, enten var grimme, proppede med funktioner eller begge dele. Jeg ville bare have en overskuelig liste, hvor hvert beløb kan omregnes til alle de andre. Ikke mere.
+
+Mars — Minimalist And Really Simple. En voksende samling af små, enkle værktøjer bygget på samme idé: Løs ét problem godt uden at kræve din opmærksomhed. Ingen reklamer, ingen sporing og intet, der prøver at fastholde dig. Lavet af én person, fordi jeg tror på værktøjer, der hjælper dig i stedet for at modarbejde dig.

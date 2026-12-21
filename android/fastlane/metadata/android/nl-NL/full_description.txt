@@ -1,0 +1,11 @@
+Met deze valutacalculator is elke rij tegelijk invoer en uitvoer. Tik op een valuta, voer een bedrag in en alle andere bedragen worden meteen bijgewerkt. Geen basisvaluta en geen extra stappen.
+
+- Kies uit 60 valuta's en tik op een valuta om bedragen om te rekenen
+- Wisselkoersen zodra je de app opent; ze worden opgeslagen zodat je ook offline kunt rekenen
+- Veeg naar links om een valuta te verwijderen, naar rechts om het bedrag te kopiëren, of houd ingedrukt om een valuta bovenaan te zetten
+- Helemaal zwart-wit, met een donker of licht thema in Instellingen
+- Geen advertenties, geen tracking en geen account nodig
+
+Ik heb deze app gemaakt omdat elke valutacalculator die ik vond lelijk, te druk of allebei was. Ik wilde gewoon een overzichtelijke lijst waarin je elk bedrag meteen in alle andere valuta ziet, meer niet.
+
+Mars — Minimalist And Really Simple. Een groeiende reeks kleine, rustige tools met één idee: één probleem goed oplossen, zonder je aandacht op te eisen. Geen advertenties, geen tracking en niets dat bedoeld is om je vast te houden. Gemaakt door één persoon, vanuit de overtuiging dat tools voor je moeten werken, niet tegen je.

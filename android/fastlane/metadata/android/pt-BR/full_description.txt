@@ -1,0 +1,11 @@
+Um conversor de moedas em que cada linha serve para inserir e consultar valores. Toque em qualquer moeda, digite um número e todas as outras são atualizadas na hora. Sem moeda-base, sem etapas extras.
+
+- 60 moedas disponíveis; toque em qualquer uma para converter entre elas
+- Taxas de câmbio atualizadas ao abrir o app e armazenadas em cache para uso offline
+- Deslize para a esquerda para remover uma moeda, para a direita para copiar o valor ou toque e mantenha pressionado para mover uma moeda para o topo
+- Preto e branco, com opção de tema escuro ou claro em Configurações
+- Sem anúncios, rastreamento nem necessidade de criar uma conta
+
+Criei este app porque todos os conversores de moedas que encontrei eram feios, cheios de recursos desnecessários ou as duas coisas. Queria uma lista simples em que qualquer valor pudesse ser convertido para qualquer uma das outras moedas, só isso.
+
+Mars — Minimalist And Really Simple. Uma coleção crescente de ferramentas simples e discretas, feitas com uma ideia: resolver bem um problema sem disputar a sua atenção. Sem anúncios, rastreamento ou nada feito para fazer você passar mais tempo no app. Feito por uma pessoa, com a convicção de que ferramentas devem trabalhar para você, não contra você.

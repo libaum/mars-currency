@@ -1,0 +1,11 @@
+En valutakalkulator der hver rad både er et felt du kan skrive i og et resultat. Trykk på en valuta, skriv inn et beløp, så oppdateres alle de andre med en gang. Ingen grunnvaluta eller ekstra steg.
+
+- Velg blant 60 valutaer, og trykk på en for å regne om til de andre
+- Henter oppdaterte valutakurser hver gang du åpner appen, og lagrer dem så appen også fungerer uten nett
+- Sveip til venstre for å fjerne en valuta, til høyre for å kopiere beløpet, eller trykk og hold for å flytte den til toppen
+- Bare svart og hvitt. Velg mørkt eller lyst tema i Innstillinger
+- Ingen annonser, ingen sporing og ingen konto nødvendig
+
+Jeg laget appen fordi alle valutakalkulatorene jeg fant, enten var stygge, fulle av unødvendige funksjoner eller begge deler. Jeg ville ha en ryddig liste der hvert beløp kan regnes om til alle de andre valutaene, ikke noe mer.
+
+Mars — Minimalist And Really Simple. En voksende samling små, rolige verktøy med én idé til felles: å løse ett problem godt, uten å prøve å fange oppmerksomheten din. Ingen annonser, ingen sporing, ingenting som er laget for å få deg til å bli værende. Laget av én person, fordi jeg tror på verktøy som hjelper deg, ikke motarbeider deg.

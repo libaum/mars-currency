@@ -1,0 +1,11 @@
+To przelicznik walut, w którym każdy wiersz służy zarówno do wpisywania kwoty, jak i wyświetlania wyniku. Wybierz dowolną walutę, wpisz kwotę, a wartości w pozostałych wierszach przeliczą się od razu. Bez waluty bazowej i zbędnych kroków.
+
+- 60 walut do wyboru — wybierz jedną, by przeliczyć kwotę na pozostałe
+- Kursy odświeżają się przy każdym uruchomieniu aplikacji i są zapisywane w pamięci podręcznej, więc aplikacja działa też offline
+- Przesuń w lewo, by usunąć walutę, w prawo, by skopiować kwotę; przytrzymaj, by przenieść walutę na początek listy
+- Tylko czerń i biel; w Ustawieniach możesz wybrać jasny lub ciemny motyw
+- Bez reklam, śledzenia i konieczności zakładania konta
+
+Zrobiłem tę aplikację, bo każdy przelicznik walut, który znalazłem, był brzydki, przeładowany albo jedno i drugie. Chciałem po prostu przejrzystej listy, na której można przeliczyć każdą kwotę na dowolną inną. Nic więcej.
+
+Mars — Minimalist And Really Simple. Coraz większa rodzina niewielkich, spokojnych narzędzi, które łączy jedna myśl: dobrze rozwiązać jeden problem i się nie narzucać. Bez reklam, śledzenia ani niczego, co ma cię wciągać. Tworzę je sam, z przekonaniem, że narzędzia mają działać dla ciebie, a nie przeciwko tobie.

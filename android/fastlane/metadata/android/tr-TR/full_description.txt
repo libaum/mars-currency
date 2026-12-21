@@ -1,0 +1,11 @@
+Her satırı hem tutar girmek hem de sonucu görmek için kullanabildiğiniz bir döviz çevirici. Bir para birimine dokunun, tutarı girin; diğerleri anında güncellenir. Baz para birimi yok, ekstra adım yok.
+
+- Seçebileceğiniz 60 para birimi; istediğiniz para birimine dokunarak dönüşüm yapın
+- Uygulamayı her açtığınızda güncel kurlar; çevrimdışı kullanım için önbelleğe alınır
+- Bir para birimini kaldırmak için sola, tutarı kopyalamak için sağa kaydırın; en üste taşımak için basılı tutun
+- Siyah-beyaz görünüm; Ayarlar'dan koyu veya açık temayı seçin
+- Reklam yok, veri takibi yok, hesap gerekmez
+
+Bulduğum döviz çevirici uygulamaları ya çirkindi ya da gereksiz özelliklerle doluydu; bazıları ikisi birden. Her tutarı diğerleriyle karşılaştırabileceğim sade bir liste istedim, hepsi bu.
+
+Mars — Minimalist And Really Simple. Tek bir fikirle geliştirilen, büyümeye devam eden küçük ve sade araçlardan oluşan bir aile: bir sorunu iyi çözmek, dikkatinizi çekmek için yarışmamak. Reklam yok, veri takibi yok, sizi uygulamada tutmaya çalışan hiçbir şey yok. Tek başıma, araçların sizin için çalışması ve size karşı olmaması gerektiğine inandığım için geliştirdim.

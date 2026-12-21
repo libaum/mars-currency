@@ -1,0 +1,11 @@
+Ebben a valutaváltóban bármelyik pénznemnél beírhatsz egy összeget, a többi pénznem értéke pedig ehhez igazodik. Koppints egy pénznemre, írj be egy összeget, és a többi azonnal frissül. Nincs kijelölt alapvaluta, nincs felesleges lépés.
+
+- 60 pénznem közül választhatsz; koppints egyre, és válts át bármelyik másikra
+- Az app minden megnyitásakor friss árfolyamokat tölt le, és el is menti őket, így offline is használhatod
+- Húzd balra a pénznem eltávolításához, jobbra az összeg másolásához; tartsd lenyomva, ha a lista elejére szeretnéd tenni
+- Fekete-fehér megjelenés; a Beállításokban válthatsz a sötét és a világos téma között
+- Nincsenek reklámok, nincs követés, fiókra sincs szükség
+
+Azért készítettem, mert az általam talált valutaváltók vagy csúnyák, vagy túlzsúfoltak voltak, vagy mindkettő. Egy átlátható listát szerettem volna, ahol bármelyik összegből kiindulva látod a többi pénznem értékét. Ennyi.
+
+Mars — Minimalist And Really Simple. Egyszerű, visszafogott eszközök egyre bővülő családja, egyetlen ötlet köré építve: oldjanak meg jól egy problémát, és ne akarják folyton magukra vonni a figyelmedet. Nincsenek reklámok, nincs követés, semmi, ami arra késztetne, hogy folyton visszatérj. Egyedül készítem, mert hiszek abban, hogy az eszközök neked dolgozzanak, ne ellened.

@@ -1,0 +1,1 @@
+Toca una divisa, escribe una cantidad. Las demás se actualizan al instante.

@@ -1,0 +1,1 @@
+Klepni na měnu, zadej částku. Ostatní se hned přepočítají.

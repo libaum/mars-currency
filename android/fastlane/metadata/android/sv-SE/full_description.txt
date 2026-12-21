@@ -1,0 +1,11 @@
+En valutaomvandlare där varje rad kan användas både för att ange ett belopp och visa resultat. Tryck på valfri valuta, skriv ett belopp, så uppdateras alla andra direkt. Ingen basvaluta och inga extra steg.
+
+- 60 valutor att välja mellan. Tryck på valfri valuta för att räkna om beloppet
+- Växelkurserna uppdateras när du öppnar appen och sparas så att appen fungerar även offline
+- Svep åt vänster för att ta bort en valuta, åt höger för att kopiera beloppet eller tryck länge för att flytta en valuta längst upp
+- Svartvitt gränssnitt. Välj mörkt eller ljust läge i Inställningar
+- Inga annonser, ingen spårning och inget konto behövs
+
+Jag byggde appen eftersom alla valutaomvandlare jag hittade antingen var fula, plottriga eller både och. Jag ville ha en tydlig lista där du kan räkna om varje belopp till vilken valuta som helst, inget mer.
+
+Mars — Minimalist And Really Simple. En växande samling små, lugna verktyg med en gemensam idé: lösa ett problem på ett bra sätt utan att kräva din uppmärksamhet. Inga annonser, ingen spårning och inget som försöker få dig att fastna. Jag har gjort appen själv, eftersom jag tror på verktyg som hjälper dig i stället för att stå i vägen.

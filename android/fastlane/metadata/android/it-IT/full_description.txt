@@ -1,0 +1,11 @@
+Un convertitore di valute in cui puoi inserire un importo in qualsiasi riga e vedere il risultato nelle altre. Tocca una valuta, scrivi un numero e tutte le altre si aggiornano subito. Senza valuta di riferimento e senza passaggi in più.
+
+- 60 valute tra cui scegliere: tocca quella che vuoi usare per la conversione
+- Tassi aggiornati ogni volta che apri l’app e salvati per poterla usare anche offline
+- Scorri a sinistra per rimuovere una valuta, a destra per copiare l’importo; tocca e tieni premuto per spostare una valuta in cima
+- Solo bianco e nero, con modalità chiara o scura selezionabile nelle Impostazioni
+- Niente pubblicità, tracciamento o account
+
+Ho creato questa app perché i convertitori di valute che trovavo erano brutti, pieni di funzioni superflue o entrambe le cose. Volevo una lista semplice, in cui ogni importo si potesse convertire in un’altra valuta. Niente di più.
+
+Mars — Minimalist And Really Simple. Una famiglia in crescita di piccoli strumenti semplici e discreti, accomunati da un’idea: risolvere bene un problema senza contendersi la tua attenzione. Niente pubblicità, niente tracciamento e niente fatto per tenerti incollato allo schermo. Li realizzo da solo, perché credo in strumenti che lavorano per te, non contro di te.

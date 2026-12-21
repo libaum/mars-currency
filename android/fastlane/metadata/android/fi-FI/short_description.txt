@@ -1,0 +1,1 @@
+Napauta valuuttaa ja syötä summa. Muiden valuuttojen summat päivittyvät heti.
