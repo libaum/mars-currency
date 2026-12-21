@@ -10,8 +10,9 @@ class CurrencyListManager {
   final _repository = getIt<ExchangeRateRepository>();
   final _storage = getIt<LocalStorageService>();
 
-  final ValueNotifier<List<String>> visibleCurrenciesNotifier =
-      ValueNotifier([]);
+  final ValueNotifier<List<String>> visibleCurrenciesNotifier = ValueNotifier(
+    [],
+  );
   final ValueNotifier<String?> activeCurrencyNotifier = ValueNotifier(null);
   final ValueNotifier<Map<String, String>> amountsNotifier = ValueNotifier({});
 
@@ -51,8 +52,12 @@ class CurrencyListManager {
       if (code == active) {
         amounts[code] = _formatAmount(_activeAmount, code);
       } else {
-        final converted =
-            CurrencyConverter.convert(_activeAmount, active, code, rates);
+        final converted = CurrencyConverter.convert(
+          _activeAmount,
+          active,
+          code,
+          rates,
+        );
         amounts[code] = converted != null ? _formatAmount(converted, code) : '';
       }
     }
@@ -76,7 +81,9 @@ class CurrencyListManager {
       // Strip trailing zeros after decimal point
       if (str.contains('.')) {
         final trimmed = str.replaceAll(RegExp(r'0+$'), '');
-        return trimmed.endsWith('.') ? trimmed.substring(0, trimmed.length - 1) : trimmed;
+        return trimmed.endsWith('.')
+            ? trimmed.substring(0, trimmed.length - 1)
+            : trimmed;
       }
       return str;
     } else {

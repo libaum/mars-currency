@@ -105,5 +105,6 @@ class CurrencyData {
   };
 
   /// Whether [code] is displayed and entered without decimals.
-  static bool isZeroDecimal(String code) => zeroDecimalCurrencies.contains(code);
+  static bool isZeroDecimal(String code) =>
+      zeroDecimalCurrencies.contains(code);
 }

@@ -1,3 +1,4 @@
+import 'package:mars_fx/l10n/l10n.dart';
 import 'package:flutter/material.dart';
 import 'package:mars_fx/logic/settings_manager.dart';
 import 'package:mars_fx/pages/about_screen.dart';
@@ -24,7 +25,7 @@ class SettingsScreen extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.fromLTRB(40, 0, 50, 0),
               child: Text(
-                'Settings',
+                context.l10n.settingsTitle,
                 style: TextStyle(
                   fontSize: 30,
                   fontWeight: FontWeight.w300,
@@ -36,29 +37,35 @@ class SettingsScreen extends StatelessWidget {
             ValueListenableBuilder<ThemeMode>(
               valueListenable: themeManager.themeModeNotifier,
               builder: (context, mode, _) => _NavRow(
-                label: 'Appearance',
-                trailing: mode == ThemeMode.dark ? 'Dark' : 'Light',
+                label: context.l10n.settingsAppearance,
+                trailing: mode == ThemeMode.dark
+                    ? context.l10n.themeDark
+                    : context.l10n.themeLight,
                 onTap: themeManager.toggleTheme,
               ),
             ),
             ValueListenableBuilder<bool>(
               valueListenable: settings.showLongNameNotifier,
               builder: (context, showLongName, _) => _NavRow(
-                label: 'Currency names',
-                description: 'EUR  →  Euro',
-                trailing: showLongName ? 'Long' : 'Short',
+                label: context.l10n.settingsCurrencyNames,
+                description: context.l10n.currencyNamesExample(
+                  context.l10n.currencyEUR,
+                ),
+                trailing: showLongName
+                    ? context.l10n.currencyNamesLong
+                    : context.l10n.currencyNamesShort,
                 onTap: () => settings.setShowLongName(!showLongName),
               ),
             ),
             _NavRow(
-              label: 'Cheat sheet',
+              label: context.l10n.settingsCheatSheet,
               onTap: () => Navigator.push(
                 context,
                 MaterialPageRoute(builder: (_) => const CheatSheetScreen()),
               ),
             ),
             _NavRow(
-              label: 'About',
+              label: context.l10n.settingsAbout,
               onTap: () => Navigator.push(
                 context,
                 MaterialPageRoute(builder: (_) => const AboutScreen()),

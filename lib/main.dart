@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:mars_fx/l10n/l10n.dart';
 import 'package:flutter/services.dart';
 import 'package:mars_fx/pages/main_screen.dart';
 import 'package:mars_fx/services/service_locator.dart';
@@ -24,20 +25,23 @@ class MarsFX extends StatelessWidget {
         return MaterialApp(
           debugShowCheckedModeBanner: false,
           title: 'Mars Currency',
+          localizationsDelegates: AppLocalizations.localizationsDelegates,
+          supportedLocales: AppLocalizations.supportedLocales,
+          localeResolutionCallback: resolveLocale,
           theme: themeManager.lightTheme,
           darkTheme: themeManager.darkTheme,
           themeMode: themeMode,
           home: const MainScreen(),
           builder: (context, child) {
             final isDark = Theme.of(context).brightness == Brightness.dark;
-            final iconBrightness =
-                isDark ? Brightness.light : Brightness.dark;
+            final iconBrightness = isDark ? Brightness.light : Brightness.dark;
             return AnnotatedRegion<SystemUiOverlayStyle>(
               value: SystemUiOverlayStyle(
                 statusBarColor: Colors.transparent,
                 statusBarIconBrightness: iconBrightness,
-                statusBarBrightness:
-                    isDark ? Brightness.dark : Brightness.light,
+                statusBarBrightness: isDark
+                    ? Brightness.dark
+                    : Brightness.light,
                 systemNavigationBarColor: Colors.transparent,
                 systemNavigationBarDividerColor: Colors.transparent,
                 systemNavigationBarIconBrightness: iconBrightness,

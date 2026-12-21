@@ -1,3 +1,4 @@
+import 'package:mars_fx/l10n/l10n.dart';
 import 'package:flutter/material.dart';
 import 'package:mars_fx/logic/currency_list_manager.dart';
 import 'package:mars_fx/logic/settings_manager.dart';
@@ -123,7 +124,7 @@ class _MainScreenState extends State<MainScreen> {
       child: Padding(
         padding: const EdgeInsets.symmetric(vertical: 16),
         child: Text(
-          '+ Add currency',
+          context.l10n.addCurrency,
           style: TEXT_STYLE_ADD_CURRENCY.copyWith(
             color: primary.withValues(alpha: 0.4),
           ),

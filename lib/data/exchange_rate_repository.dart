@@ -2,16 +2,29 @@ import 'package:flutter/foundation.dart';
 import 'package:mars_fx/data/exchange_rate_service.dart';
 import 'package:mars_fx/data/local_storage_service.dart';
 
+/// How fresh the shown rates are; the status bar puts it into words.
+enum RateFreshness { justNow, minutes, hours, cached }
+
+class RateStatus {
+  final RateFreshness freshness;
+
+  /// Minutes or hours since the update, for [RateFreshness.minutes]/[hours].
+  final int amount;
+
+  const RateStatus(this.freshness, [this.amount = 0]);
+}
+
 /// Coordinates between the API service and local cache.
 /// Provides reactive notifiers for rates and status.
 class ExchangeRateRepository {
   final ExchangeRateService _service;
   final LocalStorageService _storage;
 
-  final ValueNotifier<Map<String, double>> ratesNotifier =
-      ValueNotifier(<String, double>{});
+  final ValueNotifier<Map<String, double>> ratesNotifier = ValueNotifier(
+    <String, double>{},
+  );
   final ValueNotifier<DateTime?> lastUpdatedNotifier = ValueNotifier(null);
-  final ValueNotifier<String> statusNotifier = ValueNotifier('');
+  final ValueNotifier<RateStatus?> statusNotifier = ValueNotifier(null);
 
   ExchangeRateRepository(this._service, this._storage) {
     _loadCached();
@@ -45,19 +58,19 @@ class ExchangeRateRepository {
   void _updateStatus() {
     final lastUpdated = lastUpdatedNotifier.value;
     if (lastUpdated == null) {
-      statusNotifier.value = '';
+      statusNotifier.value = null;
       return;
     }
 
     final diff = DateTime.now().difference(lastUpdated);
     if (diff.inMinutes < 5) {
-      statusNotifier.value = 'Updated just now';
+      statusNotifier.value = const RateStatus(RateFreshness.justNow);
     } else if (diff.inMinutes < 60) {
-      statusNotifier.value = 'Updated ${diff.inMinutes}m ago';
+      statusNotifier.value = RateStatus(RateFreshness.minutes, diff.inMinutes);
     } else if (diff.inHours < 24) {
-      statusNotifier.value = 'Updated ${diff.inHours}h ago';
+      statusNotifier.value = RateStatus(RateFreshness.hours, diff.inHours);
     } else {
-      statusNotifier.value = 'Using cached rates';
+      statusNotifier.value = const RateStatus(RateFreshness.cached);
     }
   }
 }

@@ -1,0 +1,415 @@
+{
+  "@@locale": "en",
+  "settingsTitle": "Settings",
+  "@settingsTitle": {
+    "description": "Large title of the settings page; also shown in the bottom status bar (with a '›' chevron) as the way into settings before rates were ever loaded. Max ~16 chars."
+  },
+  "settingsAppearance": "Appearance",
+  "@settingsAppearance": {
+    "description": "Settings row; tapping switches between the dark and light theme. Max ~22 chars."
+  },
+  "themeDark": "Dark",
+  "@themeDark": {
+    "description": "Value next to 'Appearance': the dark theme is on. Max ~8 chars."
+  },
+  "themeLight": "Light",
+  "@themeLight": {
+    "description": "Value next to 'Appearance': the light theme is on. Max ~8 chars."
+  },
+  "settingsCurrencyNames": "Currency names",
+  "@settingsCurrencyNames": {
+    "description": "Settings row: show currencies by code only (EUR) or with their full name (Euro). Max ~22 chars."
+  },
+  "currencyNamesExample": "EUR  →  {name}",
+  "@currencyNamesExample": {
+    "description": "Small gray example under 'Currency names'. {name} is the full name of the euro in your language. Keep 'EUR', the two spaces and the arrow.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Euro"
+      }
+    }
+  },
+  "currencyNamesLong": "Long",
+  "@currencyNamesLong": {
+    "description": "Value next to 'Currency names': full names are shown. Max ~8 chars."
+  },
+  "currencyNamesShort": "Short",
+  "@currencyNamesShort": {
+    "description": "Value next to 'Currency names': only codes are shown. Max ~8 chars."
+  },
+  "settingsCheatSheet": "Cheat sheet",
+  "@settingsCheatSheet": {
+    "description": "Settings row that opens the list of all gestures. Max ~22 chars."
+  },
+  "settingsAbout": "About",
+  "@settingsAbout": {
+    "description": "Settings row that opens the About page. Max ~22 chars."
+  },
+  "cheatSheetTitle": "Cheat Sheet",
+  "@cheatSheetTitle": {
+    "description": "Large title of the page listing every gesture; same words as the settings row 'Cheat sheet'. Max ~16 chars."
+  },
+  "cheatSectionGestures": "Gestures",
+  "@cheatSectionGestures": {
+    "description": "Small section header in the cheat sheet. Max ~22 chars."
+  },
+  "cheatSectionAdd": "Add currencies",
+  "@cheatSectionAdd": {
+    "description": "Small section header in the cheat sheet. Max ~22 chars."
+  },
+  "cheatTap": "Tap",
+  "@cheatTap": {
+    "description": "Cheat sheet, left column (gesture): tapping a currency row. Left column is 140 px wide: max ~18 chars, may wrap."
+  },
+  "cheatLongPress": "Long-press",
+  "@cheatLongPress": {
+    "description": "Cheat sheet, left column (gesture): long-pressing a currency row. Left column is 140 px wide: max ~18 chars, may wrap."
+  },
+  "cheatSwipeRight": "Swipe right",
+  "@cheatSwipeRight": {
+    "description": "Cheat sheet, left column (gesture): swiping a currency row to the right. Left column is 140 px wide: max ~18 chars, may wrap."
+  },
+  "cheatSwipeLeft": "Swipe left",
+  "@cheatSwipeLeft": {
+    "description": "Cheat sheet, left column (gesture): swiping a currency row to the left. Left column is 140 px wide: max ~18 chars, may wrap."
+  },
+  "cheatTapStatusBar": "Tap status bar",
+  "@cheatTapStatusBar": {
+    "description": "Cheat sheet, left column (gesture): tapping the small status line at the bottom ('Updated 5m ago ›'). Left column is 140 px wide: max ~18 chars, may wrap."
+  },
+  "cheatLongPressVoid": "Long-press void",
+  "@cheatLongPressVoid": {
+    "description": "Cheat sheet, left column (gesture): long-pressing the empty space below the list. Left column is 140 px wide: max ~18 chars, may wrap."
+  },
+  "cheatActivateRow": "Activate row for editing",
+  "@cheatActivateRow": {
+    "description": "Cheat sheet, right column (what happens): the row becomes the one you type into. Max ~30 chars."
+  },
+  "cheatMoveToTop": "Move row to top",
+  "@cheatMoveToTop": {
+    "description": "Cheat sheet, right column (what happens): the currency moves to the top of the list. Max ~30 chars."
+  },
+  "cheatCopyAmount": "Copy amount",
+  "@cheatCopyAmount": {
+    "description": "Cheat sheet, right column (what happens): the row's amount is copied to the clipboard. Max ~30 chars."
+  },
+  "cheatRemoveCurrency": "Remove currency",
+  "@cheatRemoveCurrency": {
+    "description": "Cheat sheet, right column (what happens): the currency is removed from the list. Max ~30 chars."
+  },
+  "cheatOpenSettings": "Open settings",
+  "@cheatOpenSettings": {
+    "description": "Cheat sheet, right column (what happens): opens the settings page. Max ~30 chars."
+  },
+  "cheatOpensSearch": "Opens currency search",
+  "@cheatOpensSearch": {
+    "description": "Cheat sheet, right column (what happens): opens the page where you search and add a currency. Max ~30 chars."
+  },
+  "addCurrency": "+ Add currency",
+  "@addCurrency": {
+    "description": "Text button at the end of the currency list; also the left column of the cheat sheet. Keep the leading '+ '. Max ~22 chars."
+  },
+  "searchHint": "Search currencies",
+  "@searchHint": {
+    "description": "Gray placeholder in the search field of the add-currency page (search by code or name). Max ~26 chars."
+  },
+  "statusJustNow": "Updated just now",
+  "@statusJustNow": {
+    "description": "Small status line at the bottom: exchange rates were refreshed less than 5 minutes ago. Max ~28 chars."
+  },
+  "statusMinutesAgo": "Updated {minutes}m ago",
+  "@statusMinutesAgo": {
+    "description": "Small status line at the bottom: rates refreshed {minutes} minutes ago (5–59). Use your language's short form for minutes. Max ~28 chars.",
+    "placeholders": {
+      "minutes": {
+        "type": "int",
+        "example": "12"
+      }
+    }
+  },
+  "statusHoursAgo": "Updated {hours}h ago",
+  "@statusHoursAgo": {
+    "description": "Small status line at the bottom: rates refreshed {hours} hours ago (1–23). Use your language's short form for hours. Max ~28 chars.",
+    "placeholders": {
+      "hours": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "statusCached": "Using cached rates",
+  "@statusCached": {
+    "description": "Small status line at the bottom: no fresh rates for over a day (offline), the app uses the last saved rates. Max ~28 chars."
+  },
+  "aboutWhy": "I built this because every currency converter on the store was ugly, bloated, or both.",
+  "@aboutWhy": {
+    "description": "About page: the developer's personal reason, first person, dry and honest. 'the store' = Google Play."
+  },
+  "aboutIdea": "Every currency is both input and output.\nTap any row, type, and everything else updates.",
+  "@aboutIdea": {
+    "description": "About page: the single idea of the app. Keep the line break (\\n) between the two sentences."
+  },
+  "aboutRatesAttribution": "Exchange rates by {source}.",
+  "@aboutRatesAttribution": {
+    "description": "Small credit line. {source} becomes the link 'exchangerate-api.com'. Keep the placeholder.",
+    "placeholders": {
+      "source": {
+        "type": "String",
+        "example": "exchangerate-api.com"
+      }
+    }
+  },
+  "aboutMars": "Mars — Minimalist And Really Simple. A growing family of small, calm tools built around one idea: solve one problem well, and never fight for your attention. No ads, no tracking, nothing built to keep you hooked. Made by one person, out of conviction — tools that work for you, not on you.",
+  "@aboutMars": {
+    "description": "About page, the shared paragraph about the Mars app family. 'Mars — Minimalist And Really Simple' explains the brand acronym: keep that part in English exactly. Translate the rest. 'work for you, not on you' is a deliberate contrast: apps that serve you vs. apps that manipulate you."
+  },
+  "aboutMoreApps": "More Mars apps",
+  "@aboutMoreApps": {
+    "description": "About page link: opens the developer's page on Google Play. Max ~26 chars."
+  },
+  "aboutRate": "Rate Mars Currency",
+  "@aboutRate": {
+    "description": "About page link: opens the Google Play page to leave a rating. 'Mars Currency' is the app name, keep it. Max ~30 chars."
+  },
+  "currencyAED": "UAE Dirham",
+  "@currencyAED": {
+    "description": "Full name of the currency with ISO code AED, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyALL": "Albanian Lek",
+  "@currencyALL": {
+    "description": "Full name of the currency with ISO code ALL, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyARS": "Argentine Peso",
+  "@currencyARS": {
+    "description": "Full name of the currency with ISO code ARS, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyAUD": "Australian Dollar",
+  "@currencyAUD": {
+    "description": "Full name of the currency with ISO code AUD, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyBAM": "Bosnian Convertible Mark",
+  "@currencyBAM": {
+    "description": "Full name of the currency with ISO code BAM, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyBGN": "Bulgarian Lev",
+  "@currencyBGN": {
+    "description": "Full name of the currency with ISO code BGN, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyBRL": "Brazilian Real",
+  "@currencyBRL": {
+    "description": "Full name of the currency with ISO code BRL, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyCAD": "Canadian Dollar",
+  "@currencyCAD": {
+    "description": "Full name of the currency with ISO code CAD, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyCHF": "Swiss Franc",
+  "@currencyCHF": {
+    "description": "Full name of the currency with ISO code CHF, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyCLP": "Chilean Peso",
+  "@currencyCLP": {
+    "description": "Full name of the currency with ISO code CLP, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyCNY": "Chinese Yuan",
+  "@currencyCNY": {
+    "description": "Full name of the currency with ISO code CNY, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyCOP": "Colombian Peso",
+  "@currencyCOP": {
+    "description": "Full name of the currency with ISO code COP, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyCRC": "Costa Rican Colón",
+  "@currencyCRC": {
+    "description": "Full name of the currency with ISO code CRC, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyCZK": "Czech Koruna",
+  "@currencyCZK": {
+    "description": "Full name of the currency with ISO code CZK, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyDKK": "Danish Krone",
+  "@currencyDKK": {
+    "description": "Full name of the currency with ISO code DKK, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyDOP": "Dominican Peso",
+  "@currencyDOP": {
+    "description": "Full name of the currency with ISO code DOP, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyEGP": "Egyptian Pound",
+  "@currencyEGP": {
+    "description": "Full name of the currency with ISO code EGP, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyEUR": "Euro",
+  "@currencyEUR": {
+    "description": "Full name of the currency with ISO code EUR, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyFJD": "Fijian Dollar",
+  "@currencyFJD": {
+    "description": "Full name of the currency with ISO code FJD, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyGBP": "British Pound",
+  "@currencyGBP": {
+    "description": "Full name of the currency with ISO code GBP, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyGEL": "Georgian Lari",
+  "@currencyGEL": {
+    "description": "Full name of the currency with ISO code GEL, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyHKD": "Hong Kong Dollar",
+  "@currencyHKD": {
+    "description": "Full name of the currency with ISO code HKD, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyHUF": "Hungarian Forint",
+  "@currencyHUF": {
+    "description": "Full name of the currency with ISO code HUF, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyIDR": "Indonesian Rupiah",
+  "@currencyIDR": {
+    "description": "Full name of the currency with ISO code IDR, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyILS": "Israeli Shekel",
+  "@currencyILS": {
+    "description": "Full name of the currency with ISO code ILS, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyINR": "Indian Rupee",
+  "@currencyINR": {
+    "description": "Full name of the currency with ISO code INR, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyISK": "Icelandic Króna",
+  "@currencyISK": {
+    "description": "Full name of the currency with ISO code ISK, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyJOD": "Jordanian Dinar",
+  "@currencyJOD": {
+    "description": "Full name of the currency with ISO code JOD, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyJPY": "Japanese Yen",
+  "@currencyJPY": {
+    "description": "Full name of the currency with ISO code JPY, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyKES": "Kenyan Shilling",
+  "@currencyKES": {
+    "description": "Full name of the currency with ISO code KES, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyKHR": "Cambodian Riel",
+  "@currencyKHR": {
+    "description": "Full name of the currency with ISO code KHR, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyKRW": "South Korean Won",
+  "@currencyKRW": {
+    "description": "Full name of the currency with ISO code KRW, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyLAK": "Lao Kip",
+  "@currencyLAK": {
+    "description": "Full name of the currency with ISO code LAK, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyLKR": "Sri Lankan Rupee",
+  "@currencyLKR": {
+    "description": "Full name of the currency with ISO code LKR, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyMAD": "Moroccan Dirham",
+  "@currencyMAD": {
+    "description": "Full name of the currency with ISO code MAD, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyMUR": "Mauritian Rupee",
+  "@currencyMUR": {
+    "description": "Full name of the currency with ISO code MUR, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyMVR": "Maldivian Rufiyaa",
+  "@currencyMVR": {
+    "description": "Full name of the currency with ISO code MVR, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyMXN": "Mexican Peso",
+  "@currencyMXN": {
+    "description": "Full name of the currency with ISO code MXN, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyMYR": "Malaysian Ringgit",
+  "@currencyMYR": {
+    "description": "Full name of the currency with ISO code MYR, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyNOK": "Norwegian Krone",
+  "@currencyNOK": {
+    "description": "Full name of the currency with ISO code NOK, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyNPR": "Nepalese Rupee",
+  "@currencyNPR": {
+    "description": "Full name of the currency with ISO code NPR, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyNZD": "New Zealand Dollar",
+  "@currencyNZD": {
+    "description": "Full name of the currency with ISO code NZD, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyPEN": "Peruvian Sol",
+  "@currencyPEN": {
+    "description": "Full name of the currency with ISO code PEN, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyPHP": "Philippine Peso",
+  "@currencyPHP": {
+    "description": "Full name of the currency with ISO code PHP, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyPLN": "Polish Złoty",
+  "@currencyPLN": {
+    "description": "Full name of the currency with ISO code PLN, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyQAR": "Qatari Riyal",
+  "@currencyQAR": {
+    "description": "Full name of the currency with ISO code QAR, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyRON": "Romanian Leu",
+  "@currencyRON": {
+    "description": "Full name of the currency with ISO code RON, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyRSD": "Serbian Dinar",
+  "@currencyRSD": {
+    "description": "Full name of the currency with ISO code RSD, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencySAR": "Saudi Riyal",
+  "@currencySAR": {
+    "description": "Full name of the currency with ISO code SAR, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencySEK": "Swedish Krona",
+  "@currencySEK": {
+    "description": "Full name of the currency with ISO code SEK, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencySGD": "Singapore Dollar",
+  "@currencySGD": {
+    "description": "Full name of the currency with ISO code SGD, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyTHB": "Thai Baht",
+  "@currencyTHB": {
+    "description": "Full name of the currency with ISO code THB, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyTND": "Tunisian Dinar",
+  "@currencyTND": {
+    "description": "Full name of the currency with ISO code TND, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyTRY": "Turkish Lira",
+  "@currencyTRY": {
+    "description": "Full name of the currency with ISO code TRY, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyTWD": "New Taiwan Dollar",
+  "@currencyTWD": {
+    "description": "Full name of the currency with ISO code TWD, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyTZS": "Tanzanian Shilling",
+  "@currencyTZS": {
+    "description": "Full name of the currency with ISO code TZS, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyUSD": "United States Dollar",
+  "@currencyUSD": {
+    "description": "Full name of the currency with ISO code USD, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyVND": "Vietnamese Dong",
+  "@currencyVND": {
+    "description": "Full name of the currency with ISO code VND, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyXPF": "CFP Franc",
+  "@currencyXPF": {
+    "description": "Full name of the currency with ISO code XPF, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  },
+  "currencyZAR": "South African Rand",
+  "@currencyZAR": {
+    "description": "Full name of the currency with ISO code ZAR, shown under/next to the code. Use the standard name used by banks and exchange offices in your language (as in Unicode CLDR), not a literal translation. Max ~30 chars."
+  }
+}

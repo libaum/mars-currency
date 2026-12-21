@@ -1,3 +1,5 @@
+import 'package:mars_fx/l10n/l10n.dart';
+import 'package:mars_fx/l10n/currency_names.dart';
 import 'package:flutter/material.dart';
 import 'package:mars_fx/domain/currency_data.dart';
 import 'package:mars_fx/logic/currency_list_manager.dart';
@@ -25,17 +27,23 @@ class _CurrencySearchScreenState extends State<CurrencySearchScreen> {
 
   List<MapEntry<String, String>> get _filteredCurrencies {
     final visible = _manager.visibleCurrenciesNotifier.value;
-    final all = CurrencyData.currencies.entries
-        .where((e) => !visible.contains(e.key))
+    final l10n = context.l10n;
+    final all = CurrencyData.currencies.keys
+        .where((code) => !visible.contains(code))
+        .map(
+          (code) => MapEntry(code, localizedCurrencyName(l10n, code) ?? code),
+        )
         .toList();
 
     if (_query.isEmpty) return all;
 
     final q = _query.toLowerCase();
     return all
-        .where((e) =>
-            e.key.toLowerCase().contains(q) ||
-            e.value.toLowerCase().contains(q))
+        .where(
+          (e) =>
+              e.key.toLowerCase().contains(q) ||
+              e.value.toLowerCase().contains(q),
+        )
         .toList();
   }
 
@@ -63,7 +71,7 @@ class _CurrencySearchScreenState extends State<CurrencySearchScreen> {
                         isDense: true,
                         contentPadding: EdgeInsets.zero,
                         border: InputBorder.none,
-                        hintText: 'Search currencies',
+                        hintText: context.l10n.searchHint,
                         hintStyle: TEXT_STYLE_SEARCH_INPUT.copyWith(
                           color: primary.withValues(alpha: 0.25),
                         ),
@@ -90,10 +98,7 @@ class _CurrencySearchScreenState extends State<CurrencySearchScreen> {
             const SizedBox(height: 8),
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 32),
-              child: Divider(
-                color: primary.withValues(alpha: 0.1),
-                height: 1,
-              ),
+              child: Divider(color: primary.withValues(alpha: 0.1), height: 1),
             ),
             const SizedBox(height: 8),
             // Currency list
@@ -118,10 +123,7 @@ class _CurrencySearchScreenState extends State<CurrencySearchScreen> {
                             ),
                           ),
                           const SizedBox(height: 2),
-                          Text(
-                            entry.value,
-                            style: TEXT_STYLE_SEARCH_NAME,
-                          ),
+                          Text(entry.value, style: TEXT_STYLE_SEARCH_NAME),
                         ],
                       ),
                     ),

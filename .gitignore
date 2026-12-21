@@ -101,3 +101,6 @@ apk_archive/
 
 
 .tokensave
+
+# Localization work files (translation pipeline, never committed)
+/l10n_work/

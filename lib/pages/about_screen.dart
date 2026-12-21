@@ -1,4 +1,5 @@
 import 'package:flutter/gestures.dart';
+import 'package:mars_fx/l10n/l10n.dart';
 import 'package:flutter/material.dart';
 import 'package:mars_fx/theme/theme_constants.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -40,7 +41,7 @@ class AboutScreen extends StatelessWidget {
                 const SizedBox(height: 32),
                 // This app — personal "why" + the single idea.
                 Text(
-                  'I built this because every currency converter on the store was ugly, bloated, or both.',
+                  context.l10n.aboutWhy,
                   style: TextStyle(
                     fontSize: 15,
                     fontWeight: FontWeight.w300,
@@ -50,7 +51,7 @@ class AboutScreen extends StatelessWidget {
                 ),
                 const SizedBox(height: 24),
                 Text(
-                  'Every currency is both input and output.\nTap any row, type, and everything else updates.',
+                  context.l10n.aboutIdea,
                   style: TextStyle(
                     fontSize: 15,
                     fontWeight: FontWeight.w300,
@@ -67,8 +68,8 @@ class AboutScreen extends StatelessWidget {
                       height: 1.5,
                       color: COLOR_SECONDARY,
                     ),
-                    children: [
-                      const TextSpan(text: 'Exchange rates by '),
+                    children: _withLink(
+                      context.l10n.aboutRatesAttribution('\u0001'),
                       TextSpan(
                         text: 'exchangerate-api.com',
                         style: TextStyle(
@@ -76,10 +77,10 @@ class AboutScreen extends StatelessWidget {
                           decoration: TextDecoration.underline,
                         ),
                         recognizer: TapGestureRecognizer()
-                          ..onTap = () => _open('https://www.exchangerate-api.com/'),
+                          ..onTap = () =>
+                              _open('https://www.exchangerate-api.com/'),
                       ),
-                      const TextSpan(text: '.'),
-                    ],
+                    ),
                   ),
                 ),
                 const SizedBox(height: 32),
@@ -89,8 +90,8 @@ class AboutScreen extends StatelessWidget {
                 ),
                 const SizedBox(height: 32),
                 // About Mars — shared philosophy, identical across all apps.
-                const Text(
-                  'Mars — Minimalist And Really Simple. A growing family of small, calm tools built around one idea: solve one problem well, and never fight for your attention. No ads, no tracking, nothing built to keep you hooked. Made by one person, out of conviction — tools that work for you, not on you.',
+                Text(
+                  context.l10n.aboutMars,
                   style: TextStyle(
                     fontSize: 15,
                     fontWeight: FontWeight.w300,
@@ -100,11 +101,11 @@ class AboutScreen extends StatelessWidget {
                 ),
                 const SizedBox(height: 40),
                 _LinkRow(
-                  label: 'More Mars apps',
+                  label: context.l10n.aboutMoreApps,
                   onTap: () => _open(_MARS_DEV_PAGE),
                 ),
                 _LinkRow(
-                  label: 'Rate Mars Currency',
+                  label: context.l10n.aboutRate,
                   onTap: () => _open(_STORE_LISTING),
                 ),
                 const SizedBox(height: 20),
@@ -161,4 +162,15 @@ class _LinkRow extends StatelessWidget {
       ),
     );
   }
+}
+
+/// Splits a translated sentence at the `\u0001` placeholder mark and puts
+/// [link] there, so the link can sit wherever the language needs it.
+List<InlineSpan> _withLink(String sentence, InlineSpan link) {
+  final parts = sentence.split('\u0001');
+  return [
+    TextSpan(text: parts.first),
+    link,
+    if (parts.length > 1) TextSpan(text: parts.sublist(1).join()),
+  ];
 }
