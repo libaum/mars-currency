@@ -1,3 +1,4 @@
+import 'package:mars_fx/l10n/l10n.dart';
 import 'package:flutter/material.dart';
 import 'package:mars_fx/data/exchange_rate_repository.dart';
 import 'package:mars_fx/services/service_locator.dart';
@@ -16,12 +17,19 @@ class StatusBar extends StatelessWidget {
   Widget build(BuildContext context) {
     final repository = getIt<ExchangeRateRepository>();
 
-    return ValueListenableBuilder<String>(
+    return ValueListenableBuilder<RateStatus?>(
       valueListenable: repository.statusNotifier,
       builder: (context, status, _) {
         // Before the first successful fetch there is nothing to report, but the
         // door still needs to be there — fall back to naming the destination.
-        final label = status.isEmpty ? 'Settings' : status;
+        final l10n = context.l10n;
+        final label = switch (status?.freshness) {
+          null => l10n.settingsTitle,
+          RateFreshness.justNow => l10n.statusJustNow,
+          RateFreshness.minutes => l10n.statusMinutesAgo(status!.amount),
+          RateFreshness.hours => l10n.statusHoursAgo(status!.amount),
+          RateFreshness.cached => l10n.statusCached,
+        };
         return GestureDetector(
           behavior: HitTestBehavior.opaque,
           onTap: onTap,

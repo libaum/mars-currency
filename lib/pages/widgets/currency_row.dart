@@ -1,4 +1,6 @@
 import 'package:flutter/gestures.dart';
+import 'package:mars_fx/l10n/l10n.dart';
+import 'package:mars_fx/l10n/currency_names.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:mars_fx/domain/currency_data.dart';
@@ -224,7 +226,10 @@ class _CurrencyRowState extends State<CurrencyRow> {
                           children: [
                             Text(
                               widget.showLongName
-                                  ? (CurrencyData.currencies[widget.code] ??
+                                  ? (localizedCurrencyName(
+                                          context.l10n,
+                                          widget.code,
+                                        ) ??
                                         widget.code)
                                   : widget.code,
                               style: TEXT_STYLE_CURRENCY_CODE.copyWith(

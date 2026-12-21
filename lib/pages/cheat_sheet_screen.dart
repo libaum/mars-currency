@@ -1,3 +1,4 @@
+import 'package:mars_fx/l10n/l10n.dart';
 import 'package:flutter/material.dart';
 import 'package:mars_fx/theme/theme_constants.dart';
 
@@ -17,7 +18,7 @@ class CheatSheetScreen extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 32),
               child: Text(
-                'Cheat Sheet',
+                context.l10n.cheatSheetTitle,
                 style: TextStyle(
                   fontSize: 28,
                   fontWeight: FontWeight.w300,
@@ -32,18 +33,39 @@ class CheatSheetScreen extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    _SectionHeader('Gestures'),
+                    _SectionHeader(context.l10n.cheatSectionGestures),
                     const SizedBox(height: 20),
-                    _GestureRow('Tap', 'Activate row for editing'),
-                    _GestureRow('Long-press', 'Move row to top'),
-                    _GestureRow('Swipe right', 'Copy amount'),
-                    _GestureRow('Swipe left', 'Remove currency'),
-                    _GestureRow('Tap status bar', 'Open settings'),
-                    _GestureRow('Long-press void', 'Open settings'),
+                    _GestureRow(
+                      context.l10n.cheatTap,
+                      context.l10n.cheatActivateRow,
+                    ),
+                    _GestureRow(
+                      context.l10n.cheatLongPress,
+                      context.l10n.cheatMoveToTop,
+                    ),
+                    _GestureRow(
+                      context.l10n.cheatSwipeRight,
+                      context.l10n.cheatCopyAmount,
+                    ),
+                    _GestureRow(
+                      context.l10n.cheatSwipeLeft,
+                      context.l10n.cheatRemoveCurrency,
+                    ),
+                    _GestureRow(
+                      context.l10n.cheatTapStatusBar,
+                      context.l10n.cheatOpenSettings,
+                    ),
+                    _GestureRow(
+                      context.l10n.cheatLongPressVoid,
+                      context.l10n.cheatOpenSettings,
+                    ),
                     const SizedBox(height: 40),
-                    _SectionHeader('Add currencies'),
+                    _SectionHeader(context.l10n.cheatSectionAdd),
                     const SizedBox(height: 20),
-                    _GestureRow('+ Add currency', 'Opens currency search'),
+                    _GestureRow(
+                      context.l10n.addCurrency,
+                      context.l10n.cheatOpensSearch,
+                    ),
                     const SizedBox(height: 40),
                   ],
                 ),
