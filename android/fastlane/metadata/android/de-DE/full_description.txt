@@ -1,11 +1,13 @@
-Ein Währungsrechner, bei dem jede Zeile gleichzeitig Ein- und Ausgabe ist. Tippe auf eine Währung, gib eine Zahl ein, und alle anderen aktualisieren sich sofort. Keine Basiswährung, keine Umwege.
+Ein Währungsrechner, in dem jede Zeile Eingabe und Ergebnis ist. Tippe auf eine Währung, gib einen Betrag ein, und alle anderen rechnen beim Tippen mit.
 
-- 60 Währungen zur Auswahl, tippe, um zwischen beliebigen umzurechnen
-- Aktuelle Kurse bei jedem App-Start, zwischengespeichert, damit es auch offline funktioniert
-- Nach links wischen zum Entfernen, nach rechts zum Kopieren des Betrags, gedrückt halten schiebt eine Währung nach oben
-- Reines Schwarz-Weiß, Dark- oder Light-Mode in den Einstellungen wählbar
-- Keine Werbung, kein Tracking, kein Konto nötig
+Keine Basiswährung. Kein Tauschen-Knopf. Kein Umrechnen-Knopf.
 
-Ich habe das gebaut, weil jeder Währungsrechner, den ich fand, entweder hässlich, überladen oder beides war. Ich wollte einfach eine klare Liste, in der jede Zahl mit jeder anderen spricht, mehr nicht.
+- 60 Währungen. In deiner Liste stehen nur die, die du brauchst.
+- Tägliche Wechselkurse, auf dem Handy gespeichert, damit es auch offline funktioniert.
+- Nach rechts wischen kopiert den Betrag, nach links entfernt die Währung. Gedrückt halten schiebt sie nach oben.
+- Reines Schwarz-Weiß, dunkel oder hell.
+- Keine Werbung, kein Tracking, kein Konto.
+
+Ich habe das gebaut, weil jeder Währungsrechner, den ich fand, hässlich, überladen oder beides war. Ich wollte eine klare Liste, in der jede Zahl mit jeder anderen spricht, mehr nicht.
 
 Mars — Minimalist And Really Simple. Eine wachsende Familie kleiner, ruhiger Tools nach einer Idee: ein Problem gut lösen und nie um deine Aufmerksamkeit kämpfen. Keine Werbung, kein Tracking, nichts, das dich fesseln soll. Von einer Person gemacht, aus Überzeugung — Werkzeuge, die für dich arbeiten, nicht gegen dich.

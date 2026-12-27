@@ -105,6 +105,7 @@ class CurrencyListManager {
       list.add(code);
       visibleCurrenciesNotifier.value = list;
       _storage.setVisibleCurrencies(list);
+      activeCurrencyNotifier.value ??= code;
       _recalculate();
     }
   }
@@ -115,9 +116,12 @@ class CurrencyListManager {
     visibleCurrenciesNotifier.value = list;
     _storage.setVisibleCurrencies(list);
 
-    // If we removed the active currency, switch to the first one
-    if (activeCurrencyNotifier.value == code && list.isNotEmpty) {
-      activeCurrencyNotifier.value = list.first;
+    // If we removed the active currency, the first one takes over — with the
+    // amount it already shows, so nothing on screen changes its value.
+    if (activeCurrencyNotifier.value == code) {
+      final next = list.firstOrNull;
+      _activeAmount = double.tryParse(amountsNotifier.value[next] ?? '') ?? 0;
+      activeCurrencyNotifier.value = next;
     }
     _recalculate();
   }

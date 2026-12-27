@@ -20,13 +20,12 @@ class ThemeManager {
     }
   }
 
-  void toggleTheme() {
-    if (themeModeNotifier.value == ThemeMode.dark) {
-      themeModeNotifier.value = ThemeMode.light;
-    } else {
-      // Both system and light → dark
-      themeModeNotifier.value = ThemeMode.dark;
-    }
+  /// Switches away from [current], the brightness on screen — while the theme
+  /// follows the system, the mode alone doesn't say which one that is.
+  void toggleTheme(Brightness current) {
+    themeModeNotifier.value = current == Brightness.dark
+        ? ThemeMode.light
+        : ThemeMode.dark;
     _storage.setThemeIsDark(themeModeNotifier.value == ThemeMode.dark);
   }
 

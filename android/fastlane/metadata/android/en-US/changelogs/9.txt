@@ -1,0 +1,7 @@
+- The comma works as decimal point
+- Pasted amounts are read correctly
+- The cursor stays where you put it
+- Rates are up to date when you come back to the app
+- Removing a currency keeps the other amounts as they are
+- Appearance switches on the first tap
+- Updated dependencies

@@ -3,6 +3,7 @@ import 'package:mars_fx/l10n/l10n.dart';
 import 'package:mars_fx/l10n/currency_names.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:mars_fx/domain/amount_input.dart';
 import 'package:mars_fx/domain/currency_data.dart';
 import 'package:mars_fx/theme/theme_constants.dart';
 
@@ -59,7 +60,7 @@ class _CurrencyRowState extends State<CurrencyRow> {
   @override
   void initState() {
     super.initState();
-    _controller = TextEditingController(text: widget.value);
+    _controller = TextEditingController(text: AmountInput.group(widget.value));
     _controller.addListener(_onTextChanged);
   }
 
@@ -91,7 +92,7 @@ class _CurrencyRowState extends State<CurrencyRow> {
     if (!_isEditing) {
       final raw = widget.value;
       if (_controller.text.replaceAll(' ', '') != raw) {
-        _controller.text = widget.isActive ? _formatDisplay(raw) : raw;
+        _controller.text = widget.isActive ? AmountInput.group(raw) : raw;
         if (widget.isActive) {
           _controller.selection = TextSelection.collapsed(
             offset: _controller.text.length,
@@ -101,7 +102,7 @@ class _CurrencyRowState extends State<CurrencyRow> {
     }
 
     if (widget.isActive && !oldWidget.isActive) {
-      final formatted = _formatDisplay(widget.value);
+      final formatted = AmountInput.group(widget.value);
       _controller.value = TextEditingValue(
         text: formatted,
         selection: TextSelection.collapsed(offset: formatted.length),
@@ -113,19 +114,6 @@ class _CurrencyRowState extends State<CurrencyRow> {
       _isEditing = false;
       _focusNode.unfocus();
     }
-  }
-
-  String _formatDisplay(String value) {
-    if (value.isEmpty) return value;
-    final parts = value.split('.');
-    final intPart = parts[0];
-    final decPart = parts.length > 1 ? '.${parts[1]}' : '';
-    final buf = StringBuffer();
-    for (int i = 0; i < intPart.length; i++) {
-      if (i > 0 && (intPart.length - i) % 3 == 0) buf.write(' ');
-      buf.write(intPart[i]);
-    }
-    return buf.toString() + decPart;
   }
 
   void _onTextChanged() {
@@ -277,18 +265,18 @@ class _CurrencyRowState extends State<CurrencyRow> {
               keyboardType: TextInputType.numberWithOptions(
                 decimal: !_isZeroDecimal,
               ),
-              inputFormatters: [
-                FilteringTextInputFormatter.allow(
-                  _isZeroDecimal ? RegExp(r'\d') : RegExp(r'[\d.]'),
-                ),
-                _ThousandsSeparatorFormatter(),
-              ],
+              inputFormatters: [_AmountFormatter(zeroDecimal: _isZeroDecimal)],
               onEditingComplete: () {},
             ),
           ),
           if (_controller.text.isNotEmpty)
             GestureDetector(
-              onTap: () => _controller.clear(),
+              onTap: () {
+                _controller.clear();
+                // The listener stays silent while the field has no focus.
+                widget.onValueChanged('');
+                _focusNode.requestFocus();
+              },
               child: Padding(
                 padding: const EdgeInsets.fromLTRB(16, 14, 4, 14),
                 child: Icon(
@@ -304,7 +292,7 @@ class _CurrencyRowState extends State<CurrencyRow> {
   }
 
   Widget _buildInactiveValue(Color color) {
-    final display = widget.value.isEmpty ? '' : _formatDisplay(widget.value);
+    final display = widget.value.isEmpty ? '' : AmountInput.group(widget.value);
     return SizedBox(
       height:
           TEXT_STYLE_CURRENCY_VALUE.fontSize! *
@@ -323,29 +311,26 @@ class _CurrencyRowState extends State<CurrencyRow> {
   }
 }
 
-class _ThousandsSeparatorFormatter extends TextInputFormatter {
+class _AmountFormatter extends TextInputFormatter {
+  final bool zeroDecimal;
+
+  _AmountFormatter({required this.zeroDecimal});
+
   @override
   TextEditingValue formatEditUpdate(
     TextEditingValue oldValue,
     TextEditingValue newValue,
   ) {
-    final raw = newValue.text;
-    if (raw.isEmpty) return newValue;
-
-    final parts = raw.split('.');
-    final intPart = parts[0];
-    final decPart = parts.length > 1 ? '.${parts[1]}' : '';
-
-    final buf = StringBuffer();
-    for (int i = 0; i < intPart.length; i++) {
-      if (i > 0 && (intPart.length - i) % 3 == 0) buf.write(' ');
-      buf.write(intPart[i]);
-    }
-    final formatted = buf.toString() + decPart;
-
+    final caret = newValue.selection.end;
+    final result = AmountInput.format(
+      newValue.text,
+      caret < 0 ? newValue.text.length : caret,
+      typed: newValue.text.length == oldValue.text.length + 1,
+      zeroDecimal: zeroDecimal,
+    );
     return TextEditingValue(
-      text: formatted,
-      selection: TextSelection.collapsed(offset: formatted.length),
+      text: result.text,
+      selection: TextSelection.collapsed(offset: result.caret),
     );
   }
 }
@@ -371,6 +356,8 @@ class _RowSwipeDragRecognizer extends HorizontalDragGestureRecognizer {
     if (event is PointerMoveEvent && _origin != null) {
       final delta = event.position - _origin!;
       if (delta.dx.abs() > _slop || delta.dy.abs() > _slop) {
+        // Decided once per touch: a drift after accepting must not end the drag.
+        _origin = null;
         if (delta.dx.abs() > delta.dy.abs() * 1.5) {
           resolve(GestureDisposition.accepted);
         } else {

@@ -1,11 +1,13 @@
-A currency converter where every row is both input and output. Tap any currency, type a number, and all the others update instantly. No base currency, no extra steps.
+A currency converter where every line is input and output. Tap a currency, type an amount, and all the others follow as you type.
 
-- 60 currencies to choose from, tap to convert between any of them
-- Fresh rates each time you open the app, cached so it still works offline
-- Swipe left to remove a currency, right to copy the amount, hold to move one to the top
-- Pure black and white, switch between dark and light in settings
-- No ads, no tracking, no account needed
+No base currency. No swap button. No convert button.
 
-I built this because every currency converter I found was either ugly, bloated, or both. I wanted one clean list where every number talks to every other number, nothing more.
+- 60 currencies. Keep the ones you need in one list.
+- Daily exchange rates, saved on your phone, so it still works offline.
+- Swipe right to copy an amount, left to remove a currency. Hold one to move it to the top.
+- Pure black and white, dark or light.
+- No ads, no tracking, no account.
+
+I built this because every currency converter I found was ugly, bloated, or both. I wanted one clear list where every number talks to every other number, nothing more.
 
 Mars — Minimalist And Really Simple. A growing family of small, calm tools built around one idea: solve one problem well, and never fight for your attention. No ads, no tracking, nothing built to keep you hooked. Made by one person, out of conviction — tools that work for you, not on you.

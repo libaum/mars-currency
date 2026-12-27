@@ -1,0 +1,7 @@
+- Das Komma funktioniert als Dezimalzeichen
+- Eingefügte Beträge werden richtig gelesen
+- Der Cursor bleibt, wo du ihn hinsetzt
+- Die Kurse sind aktuell, wenn du zur App zurückkommst
+- Beim Entfernen einer Währung bleiben die anderen Beträge gleich
+- Das Aussehen wechselt beim ersten Tippen
+- Aktualisierte Abhängigkeiten

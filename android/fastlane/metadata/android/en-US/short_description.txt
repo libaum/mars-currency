@@ -1,1 +1,1 @@
-Tap any currency, type a value. All others update instantly.
+Type an amount in any currency. All the others follow instantly.

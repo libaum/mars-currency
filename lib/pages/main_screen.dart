@@ -1,5 +1,6 @@
 import 'package:mars_fx/l10n/l10n.dart';
 import 'package:flutter/material.dart';
+import 'package:mars_fx/data/exchange_rate_repository.dart';
 import 'package:mars_fx/logic/currency_list_manager.dart';
 import 'package:mars_fx/logic/settings_manager.dart';
 import 'package:mars_fx/pages/currency_search_screen.dart';
@@ -19,6 +20,21 @@ class MainScreen extends StatefulWidget {
 class _MainScreenState extends State<MainScreen> {
   final _manager = getIt<CurrencyListManager>();
   final _settings = getIt<SettingsManager>();
+  late final AppLifecycleListener _lifecycle;
+
+  @override
+  void initState() {
+    super.initState();
+    _lifecycle = AppLifecycleListener(
+      onShow: getIt<ExchangeRateRepository>().onResume,
+    );
+  }
+
+  @override
+  void dispose() {
+    _lifecycle.dispose();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -98,6 +114,8 @@ class _MainScreenState extends State<MainScreen> {
   }
 
   void _onCurrencyTap(String code) {
+    // Already the input: its typed amount is more exact than the shown one.
+    if (code == _manager.activeCurrencyNotifier.value) return;
     final amounts = _manager.amountsNotifier.value;
     final currentValue = amounts[code] ?? '';
     final parsed = double.tryParse(currentValue) ?? 0;

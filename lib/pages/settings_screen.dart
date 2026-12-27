@@ -15,6 +15,8 @@ class SettingsScreen extends StatelessWidget {
     final settings = getIt<SettingsManager>();
     final themeManager = getIt<ThemeManager>();
     final primary = Theme.of(context).colorScheme.primary;
+    // What is on screen, also while the theme follows the system.
+    final brightness = Theme.of(context).brightness;
 
     return Scaffold(
       body: SafeArea(
@@ -34,15 +36,12 @@ class SettingsScreen extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 40),
-            ValueListenableBuilder<ThemeMode>(
-              valueListenable: themeManager.themeModeNotifier,
-              builder: (context, mode, _) => _NavRow(
-                label: context.l10n.settingsAppearance,
-                trailing: mode == ThemeMode.dark
-                    ? context.l10n.themeDark
-                    : context.l10n.themeLight,
-                onTap: themeManager.toggleTheme,
-              ),
+            _NavRow(
+              label: context.l10n.settingsAppearance,
+              trailing: brightness == Brightness.dark
+                  ? context.l10n.themeDark
+                  : context.l10n.themeLight,
+              onTap: () => themeManager.toggleTheme(brightness),
             ),
             ValueListenableBuilder<bool>(
               valueListenable: settings.showLongNameNotifier,

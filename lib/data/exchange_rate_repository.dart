@@ -40,6 +40,18 @@ class ExchangeRateRepository {
     }
   }
 
+  /// The app is back on screen. Its process may have lived on for days, so the
+  /// status is brought up to date and rates older than an hour are fetched
+  /// again (they change once a day).
+  Future<void> onResume() async {
+    _updateStatus();
+    final lastUpdated = lastUpdatedNotifier.value;
+    if (lastUpdated == null ||
+        DateTime.now().difference(lastUpdated).inMinutes.abs() >= 60) {
+      await refreshRates();
+    }
+  }
+
   Future<void> refreshRates() async {
     final rates = await _service.fetchLatestRates();
     if (rates != null && rates.isNotEmpty) {

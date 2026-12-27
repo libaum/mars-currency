@@ -50,6 +50,7 @@ class _CurrencySearchScreenState extends State<CurrencySearchScreen> {
   @override
   Widget build(BuildContext context) {
     final primary = Theme.of(context).colorScheme.primary;
+    final currencies = _filteredCurrencies;
 
     return Scaffold(
       body: SafeArea(
@@ -105,9 +106,9 @@ class _CurrencySearchScreenState extends State<CurrencySearchScreen> {
             Expanded(
               child: ListView.builder(
                 padding: const EdgeInsets.symmetric(horizontal: 32),
-                itemCount: _filteredCurrencies.length,
+                itemCount: currencies.length,
                 itemBuilder: (context, index) {
-                  final entry = _filteredCurrencies[index];
+                  final entry = currencies[index];
                   return GestureDetector(
                     behavior: HitTestBehavior.opaque,
                     onTap: () => Navigator.pop(context, entry.key),

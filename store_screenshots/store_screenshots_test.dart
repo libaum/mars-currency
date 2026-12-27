@@ -85,6 +85,21 @@ void main() {
     await shoot('home2');
   });
 
+  testWidgets('search', (tester) async {
+    await launch(tester, dark: true, currency: 'Euro');
+    await tester.tap(find.text('+ Add currency'));
+    await tester.pumpAndSettle();
+    // From BRL on: the list starts with the lev, which Bulgaria gave up for the euro.
+    final list = find.byType(ListView).last;
+    final row = find.ancestor(of: find.text('BRL'), matching: find.byType(GestureDetector)).first;
+    tester
+        .state<ScrollableState>(find.descendant(of: list, matching: find.byType(Scrollable)))
+        .position
+        .jumpTo(tester.getTopLeft(row).dy - tester.getTopLeft(list).dy);
+    await tester.pumpAndSettle();
+    await shoot('search');
+  });
+
   testWidgets('home2_white', (tester) async {
     await launch(tester, dark: false, currency: 'United States Dollar');
     await shoot('home2_white');
